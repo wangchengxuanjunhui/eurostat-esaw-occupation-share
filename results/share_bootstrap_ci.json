@@ -1,0 +1,161 @@
+{
+  "generated": "2026-12-23",
+  "method": "country-cluster bootstrap percentile 95% CI, B=2000, seed=20261223",
+  "y2024_main_ge4_share79": {
+    "point": 0.7035,
+    "ci_lo": 0.6748,
+    "ci_hi": 0.7349,
+    "n_rows": 29,
+    "n_countries": 29,
+    "B": 2000
+  },
+  "y2024_main_fat_min20_share79": {
+    "point": 0.774,
+    "ci_lo": 0.7219,
+    "ci_hi": 0.8048,
+    "n_rows": 18,
+    "n_countries": 18,
+    "B": 2000
+  },
+  "pooled_main_ge4_share79": {
+    "point": 0.7232,
+    "ci_lo": 0.7001,
+    "ci_hi": 0.7391,
+    "n_rows": 374,
+    "n_countries": 31,
+    "B": 2000
+  },
+  "pooled_main_fat_min20_share79": {
+    "point": 0.7625,
+    "ci_lo": 0.7193,
+    "ci_hi": 0.7941,
+    "n_rows": 290,
+    "n_countries": 27,
+    "B": 2000
+  },
+  "paired_2024_fat_minus_ge4_share79": {
+    "point": 0.0801,
+    "ci_lo": 0.0175,
+    "ci_hi": 0.1092,
+    "n_rows": 18,
+    "n_countries": 18,
+    "B": 2000
+  },
+  "paired_by_year_share79_min20": {
+    "2008": {
+      "n": 16,
+      "diff_median": 0.0258,
+      "fat_higher": 12,
+      "fat_lower": 4
+    },
+    "2009": {
+      "n": 17,
+      "diff_median": 0.0131,
+      "fat_higher": 9,
+      "fat_lower": 8
+    },
+    "2010": {
+      "n": 18,
+      "diff_median": 0.0556,
+      "fat_higher": 13,
+      "fat_lower": 5
+    },
+    "2012": {
+      "n": 19,
+      "diff_median": 0.0495,
+      "fat_higher": 13,
+      "fat_lower": 6
+    },
+    "2013": {
+      "n": 17,
+      "diff_median": 0.0539,
+      "fat_higher": 13,
+      "fat_lower": 4
+    },
+    "2014": {
+      "n": 18,
+      "diff_median": 0.0151,
+      "fat_higher": 11,
+      "fat_lower": 7
+    },
+    "2015": {
+      "n": 19,
+      "diff_median": 0.0332,
+      "fat_higher": 13,
+      "fat_lower": 6
+    },
+    "2016": {
+      "n": 21,
+      "diff_median": 0.0458,
+      "fat_higher": 14,
+      "fat_lower": 7
+    },
+    "2017": {
+      "n": 16,
+      "diff_median": 0.0622,
+      "fat_higher": 12,
+      "fat_lower": 4
+    },
+    "2018": {
+      "n": 18,
+      "diff_median": 0.0701,
+      "fat_higher": 13,
+      "fat_lower": 5
+    },
+    "2019": {
+      "n": 19,
+      "diff_median": 0.0527,
+      "fat_higher": 14,
+      "fat_lower": 5
+    },
+    "2021": {
+      "n": 19,
+      "diff_median": 0.0638,
+      "fat_higher": 13,
+      "fat_lower": 6
+    },
+    "2022": {
+      "n": 19,
+      "diff_median": 0.0653,
+      "fat_higher": 16,
+      "fat_lower": 3
+    },
+    "2023": {
+      "n": 19,
+      "diff_median": 0.0541,
+      "fat_higher": 15,
+      "fat_lower": 4
+    },
+    "2024": {
+      "n": 18,
+      "diff_median": 0.0801,
+      "fat_higher": 14,
+      "fat_lower": 4
+    }
+  },
+  "paired_all_years_share79_min20": {
+    "n": 273,
+    "diff_median": 0.0458,
+    "fat_higher": 195,
+    "fat_lower": 78
+  },
+  "paired_2008_2024_ge4_share79_change": {
+    "point": -0.0652,
+    "ci_lo": -0.1181,
+    "ci_hi": -0.0457,
+    "n_countries": 19,
+    "B": 2000
+  },
+  "paired_2008_2024_fat_share79_change": {
+    "point": -0.0067,
+    "ci_lo": -0.0615,
+    "ci_hi": 0.0595,
+    "n_countries": 12,
+    "B": 2000
+  },
+  "ratio_ci_source": "results_lfs_ratio.json: results.bootstrap (country-cluster bootstrap B=2000 seed=20261223)",
+  "table_s1_rows": 515,
+  "table_s1_cols": 26,
+  "assert_main_ge4_2024_n": 29,
+  "assert_main_fat_min20_2024_n": 18
+}
