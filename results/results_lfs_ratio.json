@@ -1,0 +1,823 @@
+{
+ "generated": "2026-12-23",
+ "source": "Eurostat hsw_mi05 (NR, A_C-N) + lfsa_egais (THS_PER, sex T, age Y15-74, wstatus EMP)",
+ "definitions": {
+  "ratio79": "ISCO7-9 accident share (D_GE4 or FAT, nine-class denominator) divided by ISCO7-9 LFS employment share (nine-class denominator)",
+  "ratio15": "ISCO1-5 accident share divided by ISCO1-5 LFS employment share",
+  "caution": "LFS就业为全国自报就业者(15-74岁,行业不限)，ESAW仅NACE A、C至N，比值仅作职业构成基准对照，不是人均风险率"
+ },
+ "merge_stats": {
+  "esaw_cy": 515,
+  "lfs_cy": 522,
+  "matched": 515
+ },
+ "lfs_nine_total_ratio": {
+  "n": 515,
+  "median": 0.9927,
+  "q1": 0.9888,
+  "q3": 0.9952,
+  "min": 0.9492,
+  "max": 0.9995
+ },
+ "assertions": {
+  "esaw_total_cy_515": true,
+  "matched_all_esaw_515": true,
+  "matched_main_ge4_374": true,
+  "matched_main_fat_356": true,
+  "matched_valid_ge4_502": true,
+  "matched_valid_fat_495": true,
+  "y2024_ge4_n29": true,
+  "y2024_ge4_ratio_med_2.45": true,
+  "y2024_ge4_min_max": true,
+  "y2024_fat_min20_n18": true,
+  "y2024_fat_min20_ratio_med_2.74": true,
+  "y2024_fat_min20_min_max_1.56_4.42": true,
+  "pooled_ge4_n374_med2.36": true,
+  "pooled_ge4_min_max_1.75_5.73": true,
+  "pooled_fat_min20_n290_med2.41": true,
+  "pooled_fat_min20_min_max_1.08_4.42": true,
+  "lfs_nine_total_median_0.9928": true,
+  "all_pass": true
+ },
+ "results": {
+  "y2024_main_ge4": {
+   "n": 29,
+   "median": 2.4495,
+   "q1": 2.2616,
+   "q3": 3.0053,
+   "min": 1.7783,
+   "max": 5.7282,
+   "countries": 29,
+   "gt1": 29,
+   "gt1_share": 1.0,
+   "min_country": "RO",
+   "max_country": "LU",
+   "country_equal_median": 2.4495
+  },
+  "y2024_main_fat_min20": {
+   "n": 18,
+   "median": 2.7367,
+   "q1": 2.384,
+   "q3": 3.3314,
+   "min": 1.5623,
+   "max": 4.4251,
+   "countries": 18,
+   "gt1": 18,
+   "gt1_share": 1.0,
+   "min_country": "AT",
+   "max_country": "SE",
+   "country_equal_median": 2.7367
+  },
+  "pooled_main_ge4": {
+   "n": 374,
+   "median": 2.3619,
+   "q1": 2.1272,
+   "q3": 2.8754,
+   "min": 1.7469,
+   "max": 5.7282,
+   "countries": 31,
+   "gt1": 374,
+   "gt1_share": 1.0,
+   "min_country": "BG",
+   "max_country": "LU",
+   "country_equal_median": 2.4742
+  },
+  "pooled_main_fat_min20": {
+   "n": 290,
+   "median": 2.4133,
+   "q1": 2.1345,
+   "q3": 2.8691,
+   "min": 1.0807,
+   "max": 4.4251,
+   "countries": 27,
+   "gt1": 290,
+   "gt1_share": 1.0,
+   "min_country": "IE",
+   "max_country": "SE",
+   "country_equal_median": 2.4321
+  },
+  "cross_2024_main_ge4": {
+   "n": 29,
+   "acc": {
+    "n": 29,
+    "median": 0.7035,
+    "q1": 0.6646,
+    "q3": 0.744,
+    "min": 0.5031,
+    "max": 0.7941
+   },
+   "emp": {
+    "n": 29,
+    "median": 0.2787,
+    "q1": 0.2182,
+    "q3": 0.319,
+    "min": 0.1377,
+    "max": 0.4141
+   }
+  },
+  "cross_2024_main_fat_min20": {
+   "n": 18,
+   "acc": {
+    "n": 18,
+    "median": 0.774,
+    "q1": 0.7,
+    "q3": 0.8026,
+    "min": 0.3789,
+    "max": 0.963
+   },
+   "emp": {
+    "n": 18,
+    "median": 0.2611,
+    "q1": 0.2349,
+    "q3": 0.3056,
+    "min": 0.1791,
+    "max": 0.4141
+   }
+  },
+  "cross_pooled_main_ge4": {
+   "n": 374,
+   "acc": {
+    "n": 374,
+    "median": 0.7232,
+    "q1": 0.6763,
+    "q3": 0.7563,
+    "min": 0.4791,
+    "max": 0.9507
+   },
+   "emp": {
+    "n": 374,
+    "median": 0.2975,
+    "q1": 0.2382,
+    "q3": 0.3425,
+    "min": 0.1377,
+    "max": 0.4379
+   }
+  },
+  "cross_pooled_main_fat_min20": {
+   "n": 290,
+   "acc": {
+    "n": 290,
+    "median": 0.7625,
+    "q1": 0.6923,
+    "q3": 0.8241,
+    "min": 0.25,
+    "max": 1.0
+   },
+   "emp": {
+    "n": 290,
+    "median": 0.3091,
+    "q1": 0.2421,
+    "q3": 0.3505,
+    "min": 0.1766,
+    "max": 0.4379
+   }
+  },
+  "isco15": {
+   "y2024_main_ge4": {
+    "ratio15": {
+     "n": 29,
+     "median": 0.3719,
+     "q1": 0.3328,
+     "q3": 0.4596,
+     "min": 0.2233,
+     "max": 0.583,
+     "countries": 29,
+     "gt1": 0,
+     "gt1_share": 0.0,
+     "min_country": "LU",
+     "max_country": "NL",
+     "country_equal_median": 0.3719
+    },
+    "acc15": {
+     "n": 29,
+     "median": 0.2667,
+     "q1": 0.2301,
+     "q3": 0.3061,
+     "min": 0.1893,
+     "max": 0.4703
+    },
+    "emp15": {
+     "n": 29,
+     "median": 0.6939,
+     "q1": 0.6596,
+     "q3": 0.754,
+     "min": 0.5073,
+     "max": 0.8493
+    },
+    "ratio15_lt1": 29
+   },
+   "y2024_main_fat_min20": {
+    "ratio15": {
+     "n": 18,
+     "median": 0.2379,
+     "q1": 0.1708,
+     "q3": 0.2695,
+     "min": 0.0,
+     "max": 0.5766,
+     "countries": 18,
+     "gt1": 0,
+     "gt1_share": 0.0,
+     "min_country": "EL",
+     "max_country": "AT",
+     "country_equal_median": 0.2379
+    },
+    "acc15": {
+     "n": 18,
+     "median": 0.1533,
+     "q1": 0.1199,
+     "q3": 0.1905,
+     "min": 0.0,
+     "max": 0.4211
+    },
+    "emp15": {
+     "n": 18,
+     "median": 0.6805,
+     "q1": 0.6529,
+     "q3": 0.7451,
+     "min": 0.5073,
+     "max": 0.8067
+    },
+    "ratio15_lt1": 18
+   },
+   "pooled_main_ge4": {
+    "ratio15": {
+     "n": 374,
+     "median": 0.3714,
+     "q1": 0.3272,
+     "q3": 0.4522,
+     "min": 0.0733,
+     "max": 0.6373,
+     "countries": 31,
+     "gt1": 0,
+     "gt1_share": 0.0,
+     "min_country": "ES",
+     "max_country": "NL",
+     "country_equal_median": 0.3709
+    },
+    "acc15": {
+     "n": 374,
+     "median": 0.2505,
+     "q1": 0.2175,
+     "q3": 0.2913,
+     "min": 0.0447,
+     "max": 0.4904
+    },
+    "emp15": {
+     "n": 374,
+     "median": 0.6631,
+     "q1": 0.6163,
+     "q3": 0.7356,
+     "min": 0.37,
+     "max": 0.8493
+    },
+    "ratio15_lt1": 374
+   },
+   "pooled_main_fat_min20": {
+    "ratio15": {
+     "n": 290,
+     "median": 0.2285,
+     "q1": 0.1502,
+     "q3": 0.3281,
+     "min": 0.0,
+     "max": 0.6911,
+     "countries": 27,
+     "gt1": 0,
+     "gt1_share": 0.0,
+     "min_country": "EL",
+     "max_country": "UK",
+     "country_equal_median": 0.2449
+    },
+    "acc15": {
+     "n": 290,
+     "median": 0.15,
+     "q1": 0.1,
+     "q3": 0.202,
+     "min": 0.0,
+     "max": 0.5036
+    },
+    "emp15": {
+     "n": 290,
+     "median": 0.6543,
+     "q1": 0.6031,
+     "q3": 0.7227,
+     "min": 0.37,
+     "max": 0.8089
+    },
+    "ratio15_lt1": 290
+   }
+  },
+  "by_year": [
+   {
+    "year": 2008,
+    "ge4_n": 21,
+    "ge4_med": 2.1547,
+    "ge4_q1": 2.0119,
+    "ge4_q3": 2.5392,
+    "ge4_acc_med": 0.7755,
+    "ge4_emp_med": 0.3514,
+    "fat_n": 18,
+    "fat_med": 2.0317,
+    "fat_q1": 1.9245,
+    "fat_q3": 2.2024,
+    "fat_acc_med": 0.778,
+    "fat_emp_med": 0.3475
+   },
+   {
+    "year": 2009,
+    "ge4_n": 22,
+    "ge4_med": 2.2194,
+    "ge4_q1": 2.1066,
+    "ge4_q3": 2.6035,
+    "ge4_acc_med": 0.74,
+    "ge4_emp_med": 0.335,
+    "fat_n": 19,
+    "fat_med": 2.2626,
+    "fat_q1": 1.9542,
+    "fat_q3": 2.6393,
+    "fat_acc_med": 0.75,
+    "fat_emp_med": 0.323
+   },
+   {
+    "year": 2010,
+    "ge4_n": 21,
+    "ge4_med": 2.1647,
+    "ge4_q1": 2.0751,
+    "ge4_q3": 2.4854,
+    "ge4_acc_med": 0.7397,
+    "ge4_emp_med": 0.3373,
+    "fat_n": 19,
+    "fat_med": 2.3171,
+    "fat_q1": 2.0904,
+    "fat_q3": 2.8994,
+    "fat_acc_med": 0.7826,
+    "fat_emp_med": 0.3311
+   },
+   {
+    "year": 2011,
+    "ge4_n": 0,
+    "ge4_med": null,
+    "ge4_q1": null,
+    "ge4_q3": null,
+    "ge4_acc_med": null,
+    "ge4_emp_med": null,
+    "fat_n": 0,
+    "fat_med": null,
+    "fat_q1": null,
+    "fat_q3": null,
+    "fat_acc_med": null,
+    "fat_emp_med": null
+   },
+   {
+    "year": 2012,
+    "ge4_n": 23,
+    "ge4_med": 2.2552,
+    "ge4_q1": 2.022,
+    "ge4_q3": 2.696,
+    "ge4_acc_med": 0.7249,
+    "ge4_emp_med": 0.318,
+    "fat_n": 20,
+    "fat_med": 2.3727,
+    "fat_q1": 2.0321,
+    "fat_q3": 2.7184,
+    "fat_acc_med": 0.7517,
+    "fat_emp_med": 0.3169
+   },
+   {
+    "year": 2013,
+    "ge4_n": 22,
+    "ge4_med": 2.2784,
+    "ge4_q1": 2.0891,
+    "ge4_q3": 2.6781,
+    "ge4_acc_med": 0.7226,
+    "ge4_emp_med": 0.3124,
+    "fat_n": 18,
+    "fat_med": 2.4649,
+    "fat_q1": 2.1727,
+    "fat_q3": 2.8691,
+    "fat_acc_med": 0.7965,
+    "fat_emp_med": 0.3182
+   },
+   {
+    "year": 2014,
+    "ge4_n": 23,
+    "ge4_med": 2.2674,
+    "ge4_q1": 2.0637,
+    "ge4_q3": 2.7269,
+    "ge4_acc_med": 0.7346,
+    "ge4_emp_med": 0.3112,
+    "fat_n": 20,
+    "fat_med": 2.2937,
+    "fat_q1": 1.945,
+    "fat_q3": 2.6968,
+    "fat_acc_med": 0.7475,
+    "fat_emp_med": 0.3124
+   },
+   {
+    "year": 2015,
+    "ge4_n": 25,
+    "ge4_med": 2.3048,
+    "ge4_q1": 2.098,
+    "ge4_q3": 2.905,
+    "ge4_acc_med": 0.7256,
+    "ge4_emp_med": 0.2887,
+    "fat_n": 21,
+    "fat_med": 2.3462,
+    "fat_q1": 2.1345,
+    "fat_q3": 2.9075,
+    "fat_acc_med": 0.7305,
+    "fat_emp_med": 0.3137
+   },
+   {
+    "year": 2016,
+    "ge4_n": 26,
+    "ge4_med": 2.2865,
+    "ge4_q1": 2.1137,
+    "ge4_q3": 2.8411,
+    "ge4_acc_med": 0.7263,
+    "ge4_emp_med": 0.2917,
+    "fat_n": 22,
+    "fat_med": 2.4013,
+    "fat_q1": 2.0575,
+    "fat_q3": 2.8692,
+    "fat_acc_med": 0.7638,
+    "fat_emp_med": 0.3088
+   },
+   {
+    "year": 2017,
+    "ge4_n": 26,
+    "ge4_med": 2.3613,
+    "ge4_q1": 2.1863,
+    "ge4_q3": 2.8238,
+    "ge4_acc_med": 0.7126,
+    "ge4_emp_med": 0.2794,
+    "fat_n": 18,
+    "fat_med": 2.3383,
+    "fat_q1": 2.1247,
+    "fat_q3": 2.6098,
+    "fat_acc_med": 0.7812,
+    "fat_emp_med": 0.3215
+   },
+   {
+    "year": 2018,
+    "ge4_n": 26,
+    "ge4_med": 2.3805,
+    "ge4_q1": 2.113,
+    "ge4_q3": 2.891,
+    "ge4_acc_med": 0.714,
+    "ge4_emp_med": 0.2829,
+    "fat_n": 18,
+    "fat_med": 2.3724,
+    "fat_q1": 2.1472,
+    "fat_q3": 2.5912,
+    "fat_acc_med": 0.7603,
+    "fat_emp_med": 0.3035
+   },
+   {
+    "year": 2019,
+    "ge4_n": 26,
+    "ge4_med": 2.3594,
+    "ge4_q1": 2.1212,
+    "ge4_q3": 2.8257,
+    "ge4_acc_med": 0.6978,
+    "ge4_emp_med": 0.2851,
+    "fat_n": 21,
+    "fat_med": 2.4229,
+    "fat_q1": 2.1711,
+    "fat_q3": 3.0387,
+    "fat_acc_med": 0.7419,
+    "fat_emp_med": 0.3048
+   },
+   {
+    "year": 2020,
+    "ge4_n": 0,
+    "ge4_med": null,
+    "ge4_q1": null,
+    "ge4_q3": null,
+    "ge4_acc_med": null,
+    "ge4_emp_med": null,
+    "fat_n": 0,
+    "fat_med": null,
+    "fat_q1": null,
+    "fat_q3": null,
+    "fat_acc_med": null,
+    "fat_emp_med": null
+   },
+   {
+    "year": 2021,
+    "ge4_n": 28,
+    "ge4_med": 2.6185,
+    "ge4_q1": 2.2001,
+    "ge4_q3": 2.9949,
+    "ge4_acc_med": 0.7192,
+    "ge4_emp_med": 0.2719,
+    "fat_n": 20,
+    "fat_med": 2.6058,
+    "fat_q1": 2.2715,
+    "fat_q3": 2.9852,
+    "fat_acc_med": 0.7635,
+    "fat_emp_med": 0.2924
+   },
+   {
+    "year": 2022,
+    "ge4_n": 28,
+    "ge4_med": 2.6412,
+    "ge4_q1": 2.2013,
+    "ge4_q3": 3.003,
+    "ge4_acc_med": 0.7128,
+    "ge4_emp_med": 0.273,
+    "fat_n": 19,
+    "fat_med": 2.5563,
+    "fat_q1": 2.2858,
+    "fat_q3": 2.7888,
+    "fat_acc_med": 0.7823,
+    "fat_emp_med": 0.292
+   },
+   {
+    "year": 2023,
+    "ge4_n": 28,
+    "ge4_med": 2.5603,
+    "ge4_q1": 2.2677,
+    "ge4_q3": 2.9645,
+    "ge4_acc_med": 0.7,
+    "ge4_emp_med": 0.2613,
+    "fat_n": 19,
+    "fat_med": 2.6172,
+    "fat_q1": 2.3527,
+    "fat_q3": 2.7292,
+    "fat_acc_med": 0.7879,
+    "fat_emp_med": 0.3025
+   },
+   {
+    "year": 2024,
+    "ge4_n": 29,
+    "ge4_med": 2.4495,
+    "ge4_q1": 2.2616,
+    "ge4_q3": 3.0053,
+    "ge4_acc_med": 0.7035,
+    "ge4_emp_med": 0.2787,
+    "fat_n": 18,
+    "fat_med": 2.7367,
+    "fat_q1": 2.384,
+    "fat_q3": 3.3314,
+    "fat_acc_med": 0.774,
+    "fat_emp_med": 0.2611
+   }
+  ],
+  "break_years_single": {
+   "2011": {
+    "ge4": {
+     "n": 23,
+     "med": 2.2349,
+     "q1": 1.9754,
+     "q3": 2.836
+    },
+    "fat": {
+     "n": 19,
+     "med": 2.4354,
+     "q1": 2.1309,
+     "q3": 2.8243
+    }
+   },
+   "2020": {
+    "ge4": {
+     "n": 28,
+     "med": 2.4886,
+     "q1": 2.1896,
+     "q3": 2.9427
+    },
+    "fat": {
+     "n": 19,
+     "med": 2.3306,
+     "q1": 2.2389,
+     "q3": 2.7886
+    }
+   }
+  },
+  "paired_2024_fat_minus_ge4": {
+   "n": 18,
+   "diff_median": 0.2739,
+   "diff_q1": 0.0307,
+   "diff_q3": 0.3993,
+   "fat_higher": 14,
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "DE",
+    "DK",
+    "EL",
+    "ES",
+    "FI",
+    "HU",
+    "IT",
+    "LT",
+    "LV",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE"
+   ]
+  },
+  "paired_2008_2024_ge4": {
+   "n": 19,
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "HU",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "PL",
+    "RO",
+    "SE",
+    "SK"
+   ],
+   "med_2008": 2.0946,
+   "med_2024": 2.3848,
+   "change_median": 0.3288,
+   "change_q1": 0.1235,
+   "change_q3": 0.4103,
+   "up": 17,
+   "down": 2,
+   "acc": {
+    "n": 19,
+    "med_2008": 0.7766,
+    "med_2024": 0.7164,
+    "change_median": -0.0652
+   },
+   "emp": {
+    "n": 19,
+    "med_2008": 0.3556,
+    "med_2024": 0.2797,
+    "change_median": -0.0727
+   }
+  },
+  "paired_2008_2024_fat": {
+   "n": 12,
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "DE",
+    "EL",
+    "ES",
+    "HU",
+    "LT",
+    "LV",
+    "PL",
+    "RO",
+    "SE"
+   ],
+   "med_2008": 2.1719,
+   "med_2024": 2.5783,
+   "change_median": 0.4467,
+   "change_q1": 0.1251,
+   "change_q3": 0.5684,
+   "up": 11,
+   "down": 1,
+   "acc": {
+    "n": 12,
+    "med_2008": 0.7847,
+    "med_2024": 0.7941,
+    "change_median": -0.0067
+   },
+   "emp": {
+    "n": 12,
+    "med_2008": 0.3687,
+    "med_2024": 0.2927,
+    "change_median": -0.0655
+   }
+  },
+  "paired_country_year_fat_minus_ge4": {
+   "n": 273,
+   "diff_median": 0.1386,
+   "diff_q1": -0.0265,
+   "diff_q3": 0.3261,
+   "fat_higher": 195
+  },
+  "bootstrap": {
+   "y2024_main_ge4_ratio": {
+    "point": 2.4495,
+    "ci_lo": 2.283,
+    "ci_hi": 2.8218,
+    "B": 2000
+   },
+   "y2024_main_fat_min20_ratio": {
+    "point": 2.7367,
+    "ci_lo": 2.4069,
+    "ci_hi": 3.3314,
+    "B": 2000
+   },
+   "pooled_main_ge4_ratio": {
+    "point": 2.3619,
+    "ci_lo": 2.2044,
+    "ci_hi": 2.7135,
+    "B": 2000
+   },
+   "pooled_main_fat_min20_ratio": {
+    "point": 2.4133,
+    "ci_lo": 2.2495,
+    "ci_hi": 2.7068,
+    "B": 2000
+   },
+   "paired_2008_2024_change_ge4": {
+    "point": 0.3288,
+    "ci_lo": 0.1498,
+    "ci_hi": 0.4103,
+    "B": 2000,
+    "n_countries": 19
+   },
+   "paired_2008_2024_change_fat": {
+    "point": 0.4467,
+    "ci_lo": 0.1477,
+    "ci_hi": 0.5797,
+    "B": 2000,
+    "n_countries": 12
+   }
+  },
+  "sensitivity": {
+   "denominator_total": {
+    "pooled_main_ge4": {
+     "n": 374,
+     "median": 2.3797,
+     "min": 1.7624,
+     "max": 5.8624
+    },
+    "pooled_main_fat_min20": {
+     "n": 290,
+     "median": 2.4341,
+     "min": 1.091,
+     "max": 4.4482
+    },
+    "y2024_main_ge4": {
+     "n": 29,
+     "median": 2.4608,
+     "min": 1.7887,
+     "max": 5.8624
+    },
+    "y2024_main_fat_min20": {
+     "n": 18,
+     "median": 2.7506,
+     "min": 1.5662,
+     "max": 4.4482
+    },
+    "max_abs_diff": 0.2161
+   },
+   "exclude_b": {
+    "main_ge4_nob": {
+     "n": 365,
+     "median": 2.3474,
+     "min": 1.7469,
+     "max": 5.7282
+    },
+    "main_fat_min20_nob": {
+     "n": 283,
+     "median": 2.4069,
+     "min": 1.0807,
+     "max": 4.4251
+    }
+   },
+   "include_break": {
+    "ge4_cov95_incl_break": {
+     "n": 425,
+     "median": 2.3604
+    },
+    "fat_min20_cov95_incl_break": {
+     "n": 328,
+     "median": 2.4133
+    }
+   },
+   "coverage_threshold_2024": {
+    "0.9": {
+     "ge4_n": 29,
+     "ge4_med": 2.4495,
+     "fat_n": 19,
+     "fat_med": 2.7537
+    },
+    "0.95": {
+     "ge4_n": 29,
+     "ge4_med": 2.4495,
+     "fat_n": 18,
+     "fat_med": 2.7367
+    },
+    "0.98": {
+     "ge4_n": 26,
+     "ge4_med": 2.4264,
+     "fat_n": 16,
+     "fat_med": 2.6656
+    }
+   }
+  }
+ }
+}
