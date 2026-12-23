@@ -1,0 +1,497 @@
+{
+  "manuscript": "Manuscript_draft_v0.1.md",
+  "generated_by": "make_figures.py",
+  "Figure1": {
+    "kind": "flow_diagram",
+    "data": "occupation_share_panel.csv (valid_ge4, valid_fat, cov_ge4, cov_fat, main_ge4, main_fat, fat_min20) and results_stage2.json",
+    "nodes": {
+      "potential_country_years": 527,
+      "total_ge4_reported": 515,
+      "total_fat_reported": 512,
+      "valid_ge4": 502,
+      "valid_fat": 495,
+      "coverage_ge_0.95_ge4": 425,
+      "coverage_ge_0.95_fat": 404,
+      "main_ge4": 374,
+      "main_fat_min20": 290,
+      "main_ge4_countries": 31,
+      "main_fat_countries": 27,
+      "main_ge4_2024": 29,
+      "main_fat_2024": 18,
+      "flag_b_country_years": 71,
+      "flag_b_partial_country_years": 12
+    }
+  },
+  "Figure2": {
+    "kind": "annual_distribution",
+    "data": "results_stage2.json (by_year[].ge4_main / ge4_cov95_incl / fat_main / fat_cov95_min20_incl) and occupation_share_panel.csv",
+    "years": [
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "ge4_median": [
+      0.7755,
+      0.74,
+      0.7397,
+      0.7426,
+      0.7249,
+      0.7226,
+      0.7346,
+      0.7256,
+      0.7263,
+      0.7126,
+      0.714,
+      0.6978,
+      0.7248,
+      0.7192,
+      0.7128,
+      0.7,
+      0.7035
+    ],
+    "ge4_q1": [
+      0.7552,
+      0.7141,
+      0.7172,
+      0.6985,
+      0.6892,
+      0.6934,
+      0.6821,
+      0.6681,
+      0.6531,
+      0.6563,
+      0.6582,
+      0.6546,
+      0.6617,
+      0.6608,
+      0.6641,
+      0.6709,
+      0.6646
+    ],
+    "ge4_q3": [
+      0.8133,
+      0.7878,
+      0.7833,
+      0.7797,
+      0.7552,
+      0.7566,
+      0.7522,
+      0.7491,
+      0.7344,
+      0.7368,
+      0.7391,
+      0.7333,
+      0.7423,
+      0.7535,
+      0.7539,
+      0.7487,
+      0.744
+    ],
+    "ge4_n": [
+      21,
+      22,
+      21,
+      23,
+      23,
+      22,
+      23,
+      25,
+      26,
+      26,
+      26,
+      26,
+      28,
+      28,
+      28,
+      28,
+      29
+    ],
+    "fat_median": [
+      0.778,
+      0.75,
+      0.7826,
+      0.7755,
+      0.7517,
+      0.7965,
+      0.7475,
+      0.7305,
+      0.7638,
+      0.7812,
+      0.7603,
+      0.7419,
+      0.7778,
+      0.7635,
+      0.7823,
+      0.7879,
+      0.774
+    ],
+    "fat_q1": [
+      0.7113,
+      0.698,
+      0.7143,
+      0.7073,
+      0.6667,
+      0.7424,
+      0.65,
+      0.6833,
+      0.6364,
+      0.6923,
+      0.6486,
+      0.6778,
+      0.6829,
+      0.6985,
+      0.6981,
+      0.6712,
+      0.7
+    ],
+    "fat_q3": [
+      0.8248,
+      0.7619,
+      0.8434,
+      0.8045,
+      0.8333,
+      0.8056,
+      0.7778,
+      0.797,
+      0.7749,
+      0.8118,
+      0.8241,
+      0.8481,
+      0.8235,
+      0.8287,
+      0.8228,
+      0.8305,
+      0.8026
+    ],
+    "fat_n": [
+      18,
+      19,
+      19,
+      19,
+      20,
+      18,
+      20,
+      21,
+      22,
+      18,
+      18,
+      21,
+      19,
+      20,
+      19,
+      19,
+      18
+    ],
+    "break_years": [
+      2011,
+      2020
+    ]
+  },
+  "Figure3": {
+    "kind": "country_dot_plot",
+    "data": "occupation_share_panel.csv 2024 valid_ge4 rows (30) and main_fat & fat_min20 rows (18)",
+    "countries_ordered": [
+      "NL",
+      "IE",
+      "HR",
+      "PL",
+      "NO",
+      "FI",
+      "BG",
+      "CY",
+      "DE",
+      "DK",
+      "IT",
+      "EL",
+      "FR",
+      "MT",
+      "SK",
+      "PT",
+      "SE",
+      "CH",
+      "BE",
+      "AT",
+      "LV",
+      "RO",
+      "EE",
+      "ES",
+      "LT",
+      "SI",
+      "CZ",
+      "HU",
+      "LU",
+      "IS"
+    ],
+    "d_ge4_share": [
+      0.5031,
+      0.605,
+      0.6129,
+      0.6244,
+      0.6276,
+      0.6344,
+      0.6528,
+      0.6646,
+      0.6722,
+      0.6748,
+      0.6848,
+      0.6856,
+      0.6931,
+      0.7003,
+      0.7031,
+      0.7035,
+      0.7115,
+      0.7135,
+      0.7164,
+      0.731,
+      0.7349,
+      0.7364,
+      0.744,
+      0.7485,
+      0.7567,
+      0.7595,
+      0.7599,
+      0.7656,
+      0.789,
+      0.7941
+    ],
+    "fat_share": {
+      "AT": 0.3789,
+      "BE": 0.7941,
+      "BG": 0.8026,
+      "CH": 0.6444,
+      "DE": 0.6667,
+      "DK": 0.7619,
+      "EL": 0.963,
+      "ES": 0.8311,
+      "FI": 0.625,
+      "HU": 0.8267,
+      "IT": 0.7219,
+      "LT": 0.7667,
+      "LV": 0.76,
+      "NL": 0.7,
+      "PL": 0.7814,
+      "PT": 0.807,
+      "RO": 0.8514,
+      "SE": 0.7941
+    },
+    "n_d_ge4": 30,
+    "n_fat": 18,
+    "fr_coverage": 0.7192,
+    "extremes": {
+      "d_ge4_low": [
+        "NL",
+        0.503077
+      ],
+      "d_ge4_high": [
+        "IS",
+        0.794146
+      ],
+      "fat_low": [
+        "AT",
+        0.378947
+      ],
+      "fat_high": [
+        "EL",
+        0.962963
+      ]
+    }
+  },
+  "Figure4": {
+    "kind": "paired_difference_and_category_medians",
+    "data": "results_stage2.json (paired_fat_minus_ge4_by_year, y2024_category_medians_all_valid)",
+    "paired_by_year": {
+      "2008": {
+        "n": 20,
+        "diff_median": 0.026,
+        "fat_higher": 15,
+        "fat_lower": 5
+      },
+      "2009": {
+        "n": 21,
+        "diff_median": 0.0282,
+        "fat_higher": 13,
+        "fat_lower": 8
+      },
+      "2010": {
+        "n": 20,
+        "diff_median": 0.0556,
+        "fat_higher": 14,
+        "fat_lower": 6
+      },
+      "2011": {
+        "n": 0,
+        "diff_median": null,
+        "fat_higher": 0,
+        "fat_lower": 0
+      },
+      "2012": {
+        "n": 22,
+        "diff_median": 0.0539,
+        "fat_higher": 16,
+        "fat_lower": 6
+      },
+      "2013": {
+        "n": 20,
+        "diff_median": 0.053,
+        "fat_higher": 15,
+        "fat_lower": 5
+      },
+      "2014": {
+        "n": 21,
+        "diff_median": 0.0442,
+        "fat_higher": 14,
+        "fat_lower": 7
+      },
+      "2015": {
+        "n": 23,
+        "diff_median": 0.0332,
+        "fat_higher": 16,
+        "fat_lower": 7
+      },
+      "2016": {
+        "n": 24,
+        "diff_median": 0.0416,
+        "fat_higher": 15,
+        "fat_lower": 9
+      },
+      "2017": {
+        "n": 21,
+        "diff_median": 0.0567,
+        "fat_higher": 15,
+        "fat_lower": 6
+      },
+      "2018": {
+        "n": 23,
+        "diff_median": 0.0719,
+        "fat_higher": 17,
+        "fat_lower": 6
+      },
+      "2019": {
+        "n": 24,
+        "diff_median": 0.0852,
+        "fat_higher": 18,
+        "fat_lower": 6
+      },
+      "2020": {
+        "n": 0,
+        "diff_median": null,
+        "fat_higher": 0,
+        "fat_lower": 0
+      },
+      "2021": {
+        "n": 26,
+        "diff_median": 0.0644,
+        "fat_higher": 18,
+        "fat_lower": 8
+      },
+      "2022": {
+        "n": 25,
+        "diff_median": 0.0653,
+        "fat_higher": 19,
+        "fat_lower": 6
+      },
+      "2023": {
+        "n": 24,
+        "diff_median": 0.0619,
+        "fat_higher": 18,
+        "fat_lower": 6
+      },
+      "2024": {
+        "n": 25,
+        "diff_median": 0.0825,
+        "fat_higher": 20,
+        "fat_lower": 5
+      }
+    },
+    "category_medians_2024": {
+      "ISCO1": {
+        "D_GE4": 0.0123,
+        "FAT": 0.0228
+      },
+      "ISCO2": {
+        "D_GE4": 0.0127,
+        "FAT": 0.0041
+      },
+      "ISCO3": {
+        "D_GE4": 0.0407,
+        "FAT": 0.0314
+      },
+      "ISCO4": {
+        "D_GE4": 0.0574,
+        "FAT": 0.0165
+      },
+      "ISCO5": {
+        "D_GE4": 0.121,
+        "FAT": 0.0316
+      },
+      "ISCO6": {
+        "D_GE4": 0.022,
+        "FAT": 0.0515
+      },
+      "ISCO7": {
+        "D_GE4": 0.2865,
+        "FAT": 0.2697
+      },
+      "ISCO8": {
+        "D_GE4": 0.1819,
+        "FAT": 0.2801
+      },
+      "ISCO9": {
+        "D_GE4": 0.2009,
+        "FAT": 0.1947
+      }
+    }
+  },
+  "captions_file": "figure_captions.md",
+  "asserts": {
+    "panel_rows": 515,
+    "valid_ge4": 502,
+    "valid_fat": 495,
+    "main_ge4": 374,
+    "main_fat_min20": 290,
+    "ge4_median_2008": 0.7755,
+    "ge4_median_2024": 0.7035,
+    "fat_median_2008": 0.778,
+    "fat_median_2024": 0.774,
+    "paired_2024_median_diff": 0.0825,
+    "paired_2024_n": 25,
+    "y2024_category_medians": {
+      "D_GE4": {
+        "ISCO1": 0.0123,
+        "ISCO2": 0.0127,
+        "ISCO3": 0.0407,
+        "ISCO4": 0.0574,
+        "ISCO5": 0.121,
+        "ISCO6": 0.022,
+        "ISCO7": 0.2865,
+        "ISCO8": 0.1819,
+        "ISCO9": 0.2009
+      },
+      "FAT": {
+        "ISCO1": 0.0228,
+        "ISCO2": 0.0041,
+        "ISCO3": 0.0314,
+        "ISCO4": 0.0165,
+        "ISCO5": 0.0316,
+        "ISCO6": 0.0515,
+        "ISCO7": 0.2697,
+        "ISCO8": 0.2801,
+        "ISCO9": 0.1947
+      }
+    }
+  }
+}
