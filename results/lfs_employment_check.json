@@ -1,0 +1,47 @@
+{
+ "main_ge4_2024": {
+  "n": 29,
+  "acc_med": 0.7035,
+  "emp_med": 0.2787,
+  "ratio_med": 2.4494,
+  "ratio_min": 1.78,
+  "ratio_max": 5.73,
+  "min_country": "RO",
+  "max_country": "LU"
+ },
+ "main_ge4_strict_2024": {
+  "n": 29,
+  "acc_med": 0.7035,
+  "emp_med": 0.2787,
+  "ratio_med": 2.4494,
+  "ratio_min": 1.78,
+  "ratio_max": 5.73,
+  "min_country": "RO",
+  "max_country": "LU"
+ },
+ "main_fat_2024": {
+  "n": 25,
+  "acc_med": 0.7857,
+  "emp_med": 0.2787,
+  "ratio_med": 2.7537,
+  "ratio_min": 1.56,
+  "ratio_max": 4.84,
+  "min_country": "AT",
+  "max_country": "LU"
+ },
+ "main_ge4_allyears": {
+  "n": 374,
+  "ratio_med": 2.3615,
+  "min": 1.75,
+  "max": 5.73
+ },
+ "main_fat_allyears": {
+  "n": 356,
+  "ratio_med": 2.465,
+  "min": 0.0,
+  "max": 4.84
+ },
+ "lfs_frac_total": {
+  "median": 0.9928
+ }
+}
