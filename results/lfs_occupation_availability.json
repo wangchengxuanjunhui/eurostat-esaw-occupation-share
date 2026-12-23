@@ -1,0 +1,47 @@
+{
+ "generated": "2026-12-23",
+ "source": "Eurostat dissemination API JSON-stat, lfsa_egais (unit THS_PER, sex T, age Y15-74, wstatus EMP, freq A)",
+ "n_values": 5947,
+ "n_geos": 31,
+ "years": [
+  2008,
+  2024
+ ],
+ "lfs_country_year": {
+  "valid_nine_and_total": 522,
+  "partial": 0,
+  "none": 0
+ },
+ "y2024_main_ge4": {
+  "n": 29,
+  "acc_median": 0.7035,
+  "emp_median": 0.2787,
+  "ratio_median": 2.4494,
+  "ratio_min": 1.7782,
+  "ratio_max": 5.7301
+ },
+ "overlap": {
+  "esaw_total_cy": 515,
+  "main_ge4": {
+   "n": 374,
+   "matched_lfs": 374
+  },
+  "main_ge4_strict": {
+   "n": 365,
+   "matched_lfs": 365
+  },
+  "main_fat": {
+   "n": 356,
+   "matched_lfs": 356
+  },
+  "valid_ge4": {
+   "n": 502,
+   "matched_lfs": 502
+  },
+  "valid_fat": {
+   "n": 495,
+   "matched_lfs": 495
+  },
+  "matched_all_esaw": 515
+ }
+}
