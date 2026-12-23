@@ -1,0 +1,1092 @@
+{
+  "generated": "2026-12-23",
+  "source": "Eurostat dissemination API (JSON-stat 2.0), hsw_mi05",
+  "dataset": {
+    "id": "HSW_MI05",
+    "label": "Accidents at work by ISCO (NACE Rev. 2 activity A, C-N)",
+    "updated": "2026-09-25T11:00:00+0200",
+    "doi": "10.2908/HSW_MI05",
+    "dimensions": [
+      "freq",
+      "unit",
+      "isco88",
+      "severity",
+      "nace_r2",
+      "geo",
+      "time"
+    ],
+    "sizes": [
+      1,
+      1,
+      14,
+      3,
+      1,
+      35,
+      17
+    ],
+    "severity_labels_returned": {
+      "TOTAL": "Total",
+      "D_GE4": "4 days or over",
+      "FAT": "Fatal"
+    },
+    "isco_labels": {
+      "TOTAL": "Total",
+      "ISCO1-5": "Non manual workers",
+      "ISCO7-9": "Manual workers",
+      "ISCO0": "Armed forces",
+      "UNK": "Unknown",
+      "ISCO1": "Legislators, senior officials and managers",
+      "ISCO2": "Professionals",
+      "ISCO3": "Technicians and associate professionals",
+      "ISCO4": "Clerks",
+      "ISCO5": "Service workers and shop and market sales workers",
+      "ISCO6": "Skilled agricultural and fishery workers",
+      "ISCO7": "Craft and related trades workers",
+      "ISCO8": "Plant and machine operators and assemblers",
+      "ISCO9": "Elementary occupations"
+    },
+    "nace_label": {
+      "A_C-N": "Agriculture; industry and construction (except mining); services of the business economy"
+    },
+    "geo_labels": {
+      "EU27_2020": "European Union - 27 countries (from 2020)",
+      "EU28": "European Union - 28 countries (2013-2020)",
+      "EU27_2007": "European Union - 27 countries (2007-2013)",
+      "EU15": "European Union - 15 countries (1995-2004)",
+      "BE": "Belgium",
+      "BG": "Bulgaria",
+      "CZ": "Czechia",
+      "DK": "Denmark",
+      "DE": "Germany",
+      "EE": "Estonia",
+      "IE": "Ireland",
+      "EL": "Greece",
+      "ES": "Spain",
+      "FR": "France",
+      "HR": "Croatia",
+      "IT": "Italy",
+      "CY": "Cyprus",
+      "LV": "Latvia",
+      "LT": "Lithuania",
+      "LU": "Luxembourg",
+      "HU": "Hungary",
+      "MT": "Malta",
+      "NL": "Netherlands",
+      "AT": "Austria",
+      "PL": "Poland",
+      "PT": "Portugal",
+      "RO": "Romania",
+      "SI": "Slovenia",
+      "SK": "Slovakia",
+      "FI": "Finland",
+      "SE": "Sweden",
+      "IS": "Iceland",
+      "NO": "Norway",
+      "CH": "Switzerland",
+      "UK": "United Kingdom"
+    }
+  },
+  "status_flags": {
+    "total_status_cells": 3122,
+    "country_status_cells": 2954,
+    "agg_status_cells": 168,
+    "by_flag_country_cells": {
+      "b": 71
+    },
+    "by_year_flag": {
+      "2011|b": 1302,
+      "2013|b": 42,
+      "2014|b": 210,
+      "2017|b": 84,
+      "2019|b": 42,
+      "2020|b": 1176,
+      "2022|b": 42,
+      "2023|b": 56
+    }
+  },
+  "isco_coverage": {
+    "TOTAL": {
+      "n_country_years_with_TOTAL": 515,
+      "nine_over_total_median": 0.9976,
+      "nine_over_total_q1": 0.9781,
+      "nine_over_total_q3": 1.0,
+      "frac_ge_0.95": 0.8214,
+      "unk_share_median": 0.0017,
+      "unk_share_q3": 0.0198,
+      "by_year": {
+        "2008": {
+          "n": 27,
+          "share79_median": 0.7663,
+          "share79_q1": 0.7061,
+          "share79_q3": 0.8061,
+          "share15_median": 0.2167
+        },
+        "2009": {
+          "n": 28,
+          "share79_median": 0.7403,
+          "share79_q1": 0.7053,
+          "share79_q3": 0.7876,
+          "share15_median": 0.2321
+        },
+        "2010": {
+          "n": 29,
+          "share79_median": 0.7304,
+          "share79_q1": 0.7146,
+          "share79_q3": 0.7767,
+          "share15_median": 0.2289
+        },
+        "2011": {
+          "n": 31,
+          "share79_median": 0.7369,
+          "share79_q1": 0.6888,
+          "share79_q3": 0.7653,
+          "share15_median": 0.2332
+        },
+        "2012": {
+          "n": 29,
+          "share79_median": 0.7142,
+          "share79_q1": 0.6886,
+          "share79_q3": 0.7477,
+          "share15_median": 0.2526
+        },
+        "2013": {
+          "n": 30,
+          "share79_median": 0.7092,
+          "share79_q1": 0.6618,
+          "share79_q3": 0.7525,
+          "share15_median": 0.2682
+        },
+        "2014": {
+          "n": 29,
+          "share79_median": 0.7171,
+          "share79_q1": 0.6703,
+          "share79_q3": 0.753,
+          "share15_median": 0.2445
+        },
+        "2015": {
+          "n": 30,
+          "share79_median": 0.7068,
+          "share79_q1": 0.6651,
+          "share79_q3": 0.7443,
+          "share15_median": 0.2523
+        },
+        "2016": {
+          "n": 30,
+          "share79_median": 0.7125,
+          "share79_q1": 0.6527,
+          "share79_q3": 0.7342,
+          "share15_median": 0.2562
+        },
+        "2017": {
+          "n": 30,
+          "share79_median": 0.6989,
+          "share79_q1": 0.6564,
+          "share79_q3": 0.7368,
+          "share15_median": 0.261
+        },
+        "2018": {
+          "n": 30,
+          "share79_median": 0.7111,
+          "share79_q1": 0.6582,
+          "share79_q3": 0.7386,
+          "share15_median": 0.2596
+        },
+        "2019": {
+          "n": 29,
+          "share79_median": 0.692,
+          "share79_q1": 0.6706,
+          "share79_q3": 0.7375,
+          "share15_median": 0.2679
+        },
+        "2020": {
+          "n": 30,
+          "share79_median": 0.7248,
+          "share79_q1": 0.6721,
+          "share79_q3": 0.7428,
+          "share15_median": 0.244
+        },
+        "2021": {
+          "n": 30,
+          "share79_median": 0.7194,
+          "share79_q1": 0.6767,
+          "share79_q3": 0.755,
+          "share15_median": 0.243
+        },
+        "2022": {
+          "n": 30,
+          "share79_median": 0.7137,
+          "share79_q1": 0.6848,
+          "share79_q3": 0.7539,
+          "share15_median": 0.2479
+        },
+        "2023": {
+          "n": 30,
+          "share79_median": 0.7015,
+          "share79_q1": 0.6734,
+          "share79_q3": 0.7487,
+          "share15_median": 0.2596
+        },
+        "2024": {
+          "n": 30,
+          "share79_median": 0.7035,
+          "share79_q1": 0.6649,
+          "share79_q3": 0.7416,
+          "share15_median": 0.2668
+        }
+      }
+    },
+    "D_GE4": {
+      "n_country_years_with_TOTAL": 515,
+      "nine_over_total_median": 0.9977,
+      "nine_over_total_q1": 0.9788,
+      "nine_over_total_q3": 1.0,
+      "frac_ge_0.95": 0.8252,
+      "unk_share_median": 0.0017,
+      "unk_share_q3": 0.0193,
+      "by_year": {
+        "2008": {
+          "n": 27,
+          "share79_median": 0.7662,
+          "share79_q1": 0.7061,
+          "share79_q3": 0.8084,
+          "share15_median": 0.2168
+        },
+        "2009": {
+          "n": 28,
+          "share79_median": 0.74,
+          "share79_q1": 0.7059,
+          "share79_q3": 0.7878,
+          "share15_median": 0.234
+        },
+        "2010": {
+          "n": 29,
+          "share79_median": 0.7304,
+          "share79_q1": 0.7129,
+          "share79_q3": 0.7766,
+          "share15_median": 0.229
+        },
+        "2011": {
+          "n": 31,
+          "share79_median": 0.7352,
+          "share79_q1": 0.6886,
+          "share79_q3": 0.7657,
+          "share15_median": 0.2337
+        },
+        "2012": {
+          "n": 29,
+          "share79_median": 0.7142,
+          "share79_q1": 0.6883,
+          "share79_q3": 0.7447,
+          "share15_median": 0.2534
+        },
+        "2013": {
+          "n": 30,
+          "share79_median": 0.7086,
+          "share79_q1": 0.6619,
+          "share79_q3": 0.7508,
+          "share15_median": 0.2684
+        },
+        "2014": {
+          "n": 29,
+          "share79_median": 0.717,
+          "share79_q1": 0.6721,
+          "share79_q3": 0.7522,
+          "share15_median": 0.2446
+        },
+        "2015": {
+          "n": 30,
+          "share79_median": 0.7064,
+          "share79_q1": 0.6645,
+          "share79_q3": 0.7451,
+          "share15_median": 0.2532
+        },
+        "2016": {
+          "n": 30,
+          "share79_median": 0.7109,
+          "share79_q1": 0.6531,
+          "share79_q3": 0.7344,
+          "share15_median": 0.2594
+        },
+        "2017": {
+          "n": 30,
+          "share79_median": 0.6988,
+          "share79_q1": 0.6563,
+          "share79_q3": 0.7368,
+          "share15_median": 0.2633
+        },
+        "2018": {
+          "n": 30,
+          "share79_median": 0.7101,
+          "share79_q1": 0.6582,
+          "share79_q3": 0.7391,
+          "share15_median": 0.26
+        },
+        "2019": {
+          "n": 29,
+          "share79_median": 0.6915,
+          "share79_q1": 0.6696,
+          "share79_q3": 0.7374,
+          "share15_median": 0.268
+        },
+        "2020": {
+          "n": 30,
+          "share79_median": 0.7248,
+          "share79_q1": 0.6721,
+          "share79_q3": 0.7423,
+          "share15_median": 0.2473
+        },
+        "2021": {
+          "n": 30,
+          "share79_median": 0.7192,
+          "share79_q1": 0.6766,
+          "share79_q3": 0.7535,
+          "share15_median": 0.2432
+        },
+        "2022": {
+          "n": 30,
+          "share79_median": 0.7128,
+          "share79_q1": 0.6781,
+          "share79_q3": 0.7539,
+          "share15_median": 0.248
+        },
+        "2023": {
+          "n": 30,
+          "share79_median": 0.7,
+          "share79_q1": 0.6732,
+          "share79_q3": 0.7487,
+          "share15_median": 0.2598
+        },
+        "2024": {
+          "n": 30,
+          "share79_median": 0.7033,
+          "share79_q1": 0.6646,
+          "share79_q3": 0.7364,
+          "share15_median": 0.267
+        }
+      }
+    },
+    "FAT": {
+      "n_country_years_with_TOTAL": 512,
+      "nine_over_total_median": 1.0,
+      "nine_over_total_q1": 0.9747,
+      "nine_over_total_q3": 1.0,
+      "frac_ge_0.95": 0.7891,
+      "unk_share_median": 0.0,
+      "unk_share_q3": 0.0217,
+      "by_year": {
+        "2008": {
+          "n": 26,
+          "share79_median": 0.788,
+          "share79_q1": 0.7119,
+          "share79_q3": 0.8333,
+          "share15_median": 0.1698
+        },
+        "2009": {
+          "n": 27,
+          "share79_median": 0.7586,
+          "share79_q1": 0.698,
+          "share79_q3": 0.8333,
+          "share15_median": 0.1587
+        },
+        "2010": {
+          "n": 28,
+          "share79_median": 0.7849,
+          "share79_q1": 0.713,
+          "share79_q3": 0.8503,
+          "share15_median": 0.1253
+        },
+        "2011": {
+          "n": 30,
+          "share79_median": 0.7847,
+          "share79_q1": 0.7063,
+          "share79_q3": 0.8235,
+          "share15_median": 0.1217
+        },
+        "2012": {
+          "n": 27,
+          "share79_median": 0.7778,
+          "share79_q1": 0.6667,
+          "share79_q3": 0.8333,
+          "share15_median": 0.1434
+        },
+        "2013": {
+          "n": 29,
+          "share79_median": 0.7751,
+          "share79_q1": 0.6471,
+          "share79_q3": 0.8056,
+          "share15_median": 0.1538
+        },
+        "2014": {
+          "n": 29,
+          "share79_median": 0.7511,
+          "share79_q1": 0.65,
+          "share79_q3": 0.7969,
+          "share15_median": 0.1459
+        },
+        "2015": {
+          "n": 30,
+          "share79_median": 0.7319,
+          "share79_q1": 0.6809,
+          "share79_q3": 0.7692,
+          "share15_median": 0.1749
+        },
+        "2016": {
+          "n": 30,
+          "share79_median": 0.7257,
+          "share79_q1": 0.6,
+          "share79_q3": 0.7749,
+          "share15_median": 0.1699
+        },
+        "2017": {
+          "n": 30,
+          "share79_median": 0.75,
+          "share79_q1": 0.6471,
+          "share79_q3": 0.8027,
+          "share15_median": 0.1757
+        },
+        "2018": {
+          "n": 30,
+          "share79_median": 0.7547,
+          "share79_q1": 0.6486,
+          "share79_q3": 0.8241,
+          "share15_median": 0.1244
+        },
+        "2019": {
+          "n": 29,
+          "share79_median": 0.7586,
+          "share79_q1": 0.7,
+          "share79_q3": 0.8734,
+          "share15_median": 0.1429
+        },
+        "2020": {
+          "n": 30,
+          "share79_median": 0.7778,
+          "share79_q1": 0.6829,
+          "share79_q3": 0.8387,
+          "share15_median": 0.1213
+        },
+        "2021": {
+          "n": 30,
+          "share79_median": 0.7635,
+          "share79_q1": 0.6786,
+          "share79_q3": 0.8287,
+          "share15_median": 0.1425
+        },
+        "2022": {
+          "n": 30,
+          "share79_median": 0.7705,
+          "share79_q1": 0.6981,
+          "share79_q3": 0.8372,
+          "share15_median": 0.1312
+        },
+        "2023": {
+          "n": 30,
+          "share79_median": 0.7621,
+          "share79_q1": 0.6712,
+          "share79_q3": 0.8199,
+          "share15_median": 0.1396
+        },
+        "2024": {
+          "n": 30,
+          "share79_median": 0.7836,
+          "share79_q1": 0.7105,
+          "share79_q3": 0.807,
+          "share15_median": 0.1589
+        }
+      }
+    }
+  },
+  "y2024_D_GE4": {
+    "n": 30,
+    "share79_median": 0.7033,
+    "share79_q1": 0.6646,
+    "share79_q3": 0.7364,
+    "share15_median": 0.267,
+    "bottom3": [
+      [
+        "NL",
+        0.5031
+      ],
+      [
+        "IE",
+        0.605
+      ],
+      [
+        "HR",
+        0.6129
+      ]
+    ],
+    "top3": [
+      [
+        "HU",
+        0.7656
+      ],
+      [
+        "LU",
+        0.789
+      ],
+      [
+        "IS",
+        0.7941
+      ]
+    ],
+    "by_country": [
+      {
+        "geo": "NL",
+        "share79": 0.5031,
+        "share15": 0.4703
+      },
+      {
+        "geo": "IE",
+        "share79": 0.605,
+        "share15": 0.3743
+      },
+      {
+        "geo": "HR",
+        "share79": 0.6129,
+        "share15": 0.3568
+      },
+      {
+        "geo": "PL",
+        "share79": 0.6244,
+        "share15": 0.3696
+      },
+      {
+        "geo": "NO",
+        "share79": 0.6276,
+        "share15": 0.3437
+      },
+      {
+        "geo": "FI",
+        "share79": 0.6344,
+        "share15": 0.2667
+      },
+      {
+        "geo": "BG",
+        "share79": 0.6528,
+        "share15": 0.3392
+      },
+      {
+        "geo": "CY",
+        "share79": 0.6646,
+        "share15": 0.3246
+      },
+      {
+        "geo": "DE",
+        "share79": 0.6722,
+        "share15": 0.248
+      },
+      {
+        "geo": "DK",
+        "share79": 0.6748,
+        "share15": 0.2852
+      },
+      {
+        "geo": "IT",
+        "share79": 0.6848,
+        "share15": 0.2538
+      },
+      {
+        "geo": "EL",
+        "share79": 0.6856,
+        "share15": 0.3061
+      },
+      {
+        "geo": "FR",
+        "share79": 0.6931,
+        "share15": 0.3035
+      },
+      {
+        "geo": "MT",
+        "share79": 0.7003,
+        "share15": 0.2905
+      },
+      {
+        "geo": "SK",
+        "share79": 0.7031,
+        "share15": 0.2713
+      },
+      {
+        "geo": "PT",
+        "share79": 0.7035,
+        "share15": 0.269
+      },
+      {
+        "geo": "SE",
+        "share79": 0.7115,
+        "share15": 0.2673
+      },
+      {
+        "geo": "CH",
+        "share79": 0.7135,
+        "share15": 0.255
+      },
+      {
+        "geo": "BE",
+        "share79": 0.7164,
+        "share15": 0.2746
+      },
+      {
+        "geo": "AT",
+        "share79": 0.731,
+        "share15": 0.2295
+      },
+      {
+        "geo": "LV",
+        "share79": 0.7349,
+        "share15": 0.2508
+      },
+      {
+        "geo": "RO",
+        "share79": 0.7364,
+        "share15": 0.254
+      },
+      {
+        "geo": "EE",
+        "share79": 0.744,
+        "share15": 0.2301
+      },
+      {
+        "geo": "ES",
+        "share79": 0.7485,
+        "share15": 0.2237
+      },
+      {
+        "geo": "LT",
+        "share79": 0.7567,
+        "share15": 0.2302
+      },
+      {
+        "geo": "SI",
+        "share79": 0.7595,
+        "share15": 0.2177
+      },
+      {
+        "geo": "CZ",
+        "share79": 0.7599,
+        "share15": 0.2001
+      },
+      {
+        "geo": "HU",
+        "share79": 0.7656,
+        "share15": 0.2188
+      },
+      {
+        "geo": "LU",
+        "share79": 0.789,
+        "share15": 0.1897
+      },
+      {
+        "geo": "IS",
+        "share79": 0.7941,
+        "share15": 0.1893
+      }
+    ]
+  },
+  "y2024_D_GE4_cat_median": {
+    "ISCO1": {
+      "median": 0.0123,
+      "q1": 0.0085,
+      "q3": 0.0248,
+      "n": 30
+    },
+    "ISCO2": {
+      "median": 0.0127,
+      "q1": 0.0102,
+      "q3": 0.0206,
+      "n": 30
+    },
+    "ISCO3": {
+      "median": 0.0407,
+      "q1": 0.0342,
+      "q3": 0.0537,
+      "n": 30
+    },
+    "ISCO4": {
+      "median": 0.0574,
+      "q1": 0.0418,
+      "q3": 0.0689,
+      "n": 30
+    },
+    "ISCO5": {
+      "median": 0.121,
+      "q1": 0.1064,
+      "q3": 0.1479,
+      "n": 30
+    },
+    "ISCO6": {
+      "median": 0.022,
+      "q1": 0.0108,
+      "q3": 0.0287,
+      "n": 30
+    },
+    "ISCO7": {
+      "median": 0.2865,
+      "q1": 0.2287,
+      "q3": 0.3237,
+      "n": 30
+    },
+    "ISCO8": {
+      "median": 0.1819,
+      "q1": 0.1601,
+      "q3": 0.2286,
+      "n": 30
+    },
+    "ISCO9": {
+      "median": 0.2009,
+      "q1": 0.157,
+      "q3": 0.2571,
+      "n": 30
+    }
+  },
+  "y2024_FAT": {
+    "n": 30,
+    "share79_median": 0.7836,
+    "share79_q1": 0.7105,
+    "share79_q3": 0.807,
+    "share15_median": 0.1589,
+    "bottom3": [
+      [
+        "AT",
+        0.3789
+      ],
+      [
+        "NO",
+        0.5789
+      ],
+      [
+        "FI",
+        0.625
+      ]
+    ],
+    "top3": [
+      [
+        "SI",
+        0.9231
+      ],
+      [
+        "EL",
+        0.963
+      ],
+      [
+        "MT",
+        1.0
+      ]
+    ],
+    "by_country": [
+      {
+        "geo": "AT",
+        "share79": 0.3789,
+        "share15": 0.4211
+      },
+      {
+        "geo": "NO",
+        "share79": 0.5789,
+        "share15": 0.1579
+      },
+      {
+        "geo": "FI",
+        "share79": 0.625,
+        "share15": 0.125
+      },
+      {
+        "geo": "CH",
+        "share79": 0.6444,
+        "share15": 0.3111
+      },
+      {
+        "geo": "DE",
+        "share79": 0.6667,
+        "share15": 0.1273
+      },
+      {
+        "geo": "LU",
+        "share79": 0.6667,
+        "share15": 0.3333
+      },
+      {
+        "geo": "NL",
+        "share79": 0.7,
+        "share15": 0.3
+      },
+      {
+        "geo": "FR",
+        "share79": 0.7105,
+        "share15": 0.2877
+      },
+      {
+        "geo": "CZ",
+        "share79": 0.7167,
+        "share15": 0.1667
+      },
+      {
+        "geo": "IT",
+        "share79": 0.7219,
+        "share15": 0.1722
+      },
+      {
+        "geo": "CY",
+        "share79": 0.75,
+        "share15": 0.25
+      },
+      {
+        "geo": "LV",
+        "share79": 0.76,
+        "share15": 0.16
+      },
+      {
+        "geo": "DK",
+        "share79": 0.7619,
+        "share15": 0.1905
+      },
+      {
+        "geo": "LT",
+        "share79": 0.7667,
+        "share15": 0.2
+      },
+      {
+        "geo": "PL",
+        "share79": 0.7814,
+        "share15": 0.1395
+      },
+      {
+        "geo": "EE",
+        "share79": 0.7857,
+        "share15": 0.2143
+      },
+      {
+        "geo": "SK",
+        "share79": 0.7895,
+        "share15": 0.2105
+      },
+      {
+        "geo": "BE",
+        "share79": 0.7941,
+        "share15": 0.2059
+      },
+      {
+        "geo": "SE",
+        "share79": 0.7941,
+        "share15": 0.1176
+      },
+      {
+        "geo": "IS",
+        "share79": 0.8,
+        "share15": 0.0
+      },
+      {
+        "geo": "BG",
+        "share79": 0.8026,
+        "share15": 0.1711
+      },
+      {
+        "geo": "PT",
+        "share79": 0.807,
+        "share15": 0.0702
+      },
+      {
+        "geo": "HR",
+        "share79": 0.8108,
+        "share15": 0.1351
+      },
+      {
+        "geo": "HU",
+        "share79": 0.8267,
+        "share15": 0.1467
+      },
+      {
+        "geo": "ES",
+        "share79": 0.8311,
+        "share15": 0.1199
+      },
+      {
+        "geo": "RO",
+        "share79": 0.8514,
+        "share15": 0.0946
+      },
+      {
+        "geo": "IE",
+        "share79": 0.8636,
+        "share15": 0.0455
+      },
+      {
+        "geo": "SI",
+        "share79": 0.9231,
+        "share15": 0.0
+      },
+      {
+        "geo": "EL",
+        "share79": 0.963,
+        "share15": 0.0
+      },
+      {
+        "geo": "MT",
+        "share79": 1.0,
+        "share15": 0.0
+      }
+    ]
+  },
+  "y2024_FAT_cat_median": {
+    "ISCO1": {
+      "median": 0.0228,
+      "q1": 0.0,
+      "q3": 0.0455,
+      "n": 30
+    },
+    "ISCO2": {
+      "median": 0.0041,
+      "q1": 0.0,
+      "q3": 0.0133,
+      "n": 30
+    },
+    "ISCO3": {
+      "median": 0.0314,
+      "q1": 0.0,
+      "q3": 0.0632,
+      "n": 30
+    },
+    "ISCO4": {
+      "median": 0.0165,
+      "q1": 0.0,
+      "q3": 0.0312,
+      "n": 30
+    },
+    "ISCO5": {
+      "median": 0.0316,
+      "q1": 0.0,
+      "q3": 0.0515,
+      "n": 30
+    },
+    "ISCO6": {
+      "median": 0.0516,
+      "q1": 0.0018,
+      "q3": 0.0909,
+      "n": 30
+    },
+    "ISCO7": {
+      "median": 0.2697,
+      "q1": 0.1833,
+      "q3": 0.3357,
+      "n": 30
+    },
+    "ISCO8": {
+      "median": 0.2801,
+      "q1": 0.2,
+      "q3": 0.3077,
+      "n": 30
+    },
+    "ISCO9": {
+      "median": 0.1947,
+      "q1": 0.1053,
+      "q3": 0.2456,
+      "n": 30
+    }
+  },
+  "paired_2024_GE4_vs_FAT": {
+    "n": 30,
+    "diff_median": 0.0801,
+    "fat_higher_count": 23,
+    "fat_lower_count": 7,
+    "tie_count": 0,
+    "dge4_median": 0.7033,
+    "fat_median": 0.7835
+  },
+  "pc_unit_2024": {
+    "n_values": 420,
+    "min": 0.0,
+    "max": 100.0,
+    "all_equal_100": false,
+    "isco_median_pc": {
+      "ISCO0": 0.0,
+      "ISCO1": 1.23,
+      "ISCO1-5": 25.955,
+      "ISCO2": 1.27,
+      "ISCO3": 4.055,
+      "ISCO4": 5.74,
+      "ISCO5": 12.085,
+      "ISCO6": 2.2,
+      "ISCO7": 27.68,
+      "ISCO7-9": 70.16,
+      "ISCO8": 17.92,
+      "ISCO9": 19.81,
+      "TOTAL": 100.0,
+      "UNK": 0.0
+    }
+  },
+  "availability": {
+    "countries_n": 31,
+    "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FI",
+      "FR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK",
+      "UK"
+    ],
+    "years": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "country_severity_cells": 93,
+    "by_year_n_country_severity": {
+      "2008": 84,
+      "2009": 87,
+      "2010": 90,
+      "2011": 93,
+      "2012": 93,
+      "2013": 93,
+      "2014": 93,
+      "2015": 93,
+      "2016": 93,
+      "2017": 93,
+      "2018": 93,
+      "2019": 90,
+      "2020": 90,
+      "2021": 90,
+      "2022": 90,
+      "2023": 90,
+      "2024": 90
+    },
+    "has_age_or_sex_dim": false
+  }
+}
